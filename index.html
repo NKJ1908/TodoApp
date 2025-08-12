@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script
+      src="https://kit.fontawesome.com/9d1a94d434.js"
+      crossorigin="anonymous"
+      defer
+    ></script>
+    <script type="" src="./jour4.js" defer></script>
+    <style>
+      ::-webkit-scrollbar {
+        height: 10px;
+      }
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: #050323;
+      }
+      .dashbord {
+        border-radius: 20px;
+        height: 500px;
+        width: 800px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        border: 2px solid gray;
+        box-shadow: rgba(red, green, blue, 4);
+      }
+      input {
+        margin: 20px;
+        border-radius: 5px;
+        border: 2px solid gray;
+        padding: 10px;
+        outline-color: gray;
+        color: rgb(45, 45, 84);
+      }
+      select {
+        margin: 20px;
+        border-radius: 5px;
+        border: 2px solid gray;
+        padding: 10px;
+        outline: red;
+        color: gray;
+      }
+      button {
+        padding: 10px;
+        margin: 20px;
+        color: white;
+        background-color: blue;
+        border-radius: 10px;
+        border: none;
+        cursor: pointer;
+      }
+      .liste {
+        height: 300px;
+        width: 500px;
+        padding: auto;
+        color: white;
+        display: flex;
+        overflow: auto;
+        flex-direction: column;
+        list-style: none;
+        border-radius: 20px;
+      }
+      form,
+      .priorite {
+        border-bottom: 1px solid gray;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        border-radius: 20px;
+      }
+      .item {
+        padding: 15px;
+        margin: 20px;
+        font-size: 20px;
+        border-radius: 10px;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .basse {
+        border-left: 2px solid lime;
+        border-right: 2px solid lime;
+      }
+      .moyenne {
+        border-left: 2px solid orange;
+        border-right: 2px solid orange;
+      }
+      .urgente {
+        border-left: 2px solid red;
+        border-right: 2px solid red;
+      }
+      .tous {
+        border-left: 2px solid blue;
+        border-right: 2px solid blue;
+      }
+      .priorite button {
+        background-color: transparent;
+      }
+      button.basse:hover {
+        background-color: lime;
+      }
+      button.moyenne:hover {
+        background-color: orange;
+      }
+      button.urgente:hover {
+        background-color: red;
+      }
+      button.tous:hover {
+        background-color: blue;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="dashbord" class="dashbord">
+      <form class="enter">
+          <input id="tache" type="text" placeholder="Tapez votre tâche ici" />
+        <select name="" id="priorite" aria-placeholder="Priorite">
+          <option value="Basse">Basse</option>
+          <option value="Moyenne">Moyenne</option>
+          <option value="Urgente">Urgente</option>
+        </select>
+        <button type="submit">Ajouter</button>
+        <button type="button" id="vider">Vider</button>
+      </form>
+      <div class="priorite">
+        <button type="button" class="tous"></button>
+        <button type="button" class="basse"></button>
+        <button type="button" class="moyenne"></button>
+        <button type="button" class="urgente"></button>
+      </div>
+      <div class="list">
+        <ul class="liste"></ul>
+      </div>
+    </div>
+  </body>
+</html>
